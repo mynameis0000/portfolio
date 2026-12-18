@@ -530,7 +530,7 @@ details[open] .chevron {
 
 .footer-bottom {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   margin-top: 20px;
   font-size: 0.85rem;
   color: var(--text-sub);

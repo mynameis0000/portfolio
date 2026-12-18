@@ -13,13 +13,13 @@
 
   <!-- ===== 모바일 상단 바 ===== -->
   <header class="topbar">
-    <a href="#home" class="brand">[이름]</a>
+    <a href="#home" class="brand">김아리</a>
     <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="sidebar">☰</button>
   </header>
 
   <!-- ===== 왼쪽 고정 사이드바 ===== -->
   <aside class="sidebar" id="sidebar">
-    <a href="#home" class="brand">[이름]</a>
+    <a href="#home" class="brand">김아리</a>
 
     <div class="sidebar-intro">
       <p class="role">Backend <strong>Developer</strong></p>
@@ -36,6 +36,7 @@
     <nav class="nav" aria-label="페이지 메뉴">
       <a href="#home" class="nav-link">Home</a>
       <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
       <a href="#experience" class="nav-link">Experience</a>
     </nav>
 
@@ -48,7 +49,7 @@
     <section id="home" class="section hero">
       <div class="hero-copy">
         <p class="hand">hi, nice to meet you</p>
-        <h1 class="hero-title">[이름]</h1>
+        <h1 class="hero-title">김아리</h1>
         <p class="hero-text">끊임없이 배우고, 창의력을 발휘하고,<br>일상을 즐기는 개발자입니다.</p>
         <a href="#projects" class="btn btn-primary">프로젝트 보러 가기 ↓</a>
       </div>
@@ -61,7 +62,30 @@
       </div>
     </section>
 
-    <!-- ===== 1-2. Home: 프로젝트 (케이스 스터디 카드) ===== -->
+    <!-- ===== 2. About ===== -->
+    <section id="about" class="section">
+      <p class="hand">about me</p>
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about">
+        <figure class="photo-card">
+          <!-- 사진 파일을 넣으면 아래 div를 <img src="images/profile.jpg" alt="프로필 사진"> 로 교체 -->
+          <div class="photo-placeholder">사진</div>
+        </figure>
+
+        <div class="about-text">
+          <p class="about-lead">반갑습니다, 김아리입니다!</p>
+          <p>일상에 도움이 되는 소소한 프로젝트를 찾아다니는 개발자입니다. 영단어를 외울 때 쓰는 단어장, 집중할 때 보는 타이머처럼 생활 속 작은 불편에서 출발해 직접 만들어 보는 것을 좋아합니다.</p>
+          <p>만든 것이 실제로 잘 동작하는지 끝까지 확인하려고 합니다. 공동 플레이리스트에서 좋아요가 동시에 몰릴 때 생긴 문제를 비관적 락으로 해결하며, 테스트 통과에서 멈추지 않고 실제 DB에서 직접 확인하는 습관을 갖게 되었습니다.</p>
+          <p>지금은 백엔드 개발자로서 많은 사람이 매일 쓰는 기능이 안정적으로 돌아가도록, 데이터와 서버를 책임지는 일을 하고 싶습니다.</p>
+          <p>일이 없는 날에는 카페를 찾아다니거나 영어와 일본어를 공부하고, 집고양이 루나와 느긋하게 쉬는 시간을 즐깁니다.</p>
+        </div>
+      </div>
+
+      <p class="motto hand">keep learning, be creative, and enjoy every day</p>
+    </section>
+
+    <!-- ===== 3. Projects (케이스 스터디 카드) ===== -->
     <section id="projects" class="section">
       <p class="hand">selected work</p>
       <h2 class="section-title">Projects</h2>
@@ -150,31 +174,7 @@
       </div>
     </section>
 
-    <!-- ===== 2. About ===== -->
-    <section id="about" class="section">
-      <p class="hand">about me</p>
-      <h2 class="section-title">About Me</h2>
-
-      <div class="about">
-        <figure class="photo-card">
-          <!-- 사진 파일을 넣으면 아래 div를 <img src="images/profile.jpg" alt="프로필 사진"> 로 교체 -->
-          <div class="photo-placeholder">사진</div>
-        </figure>
-
-        <div class="about-text">
-          <p class="about-lead">반갑습니다, [이름]입니다!</p>
-          <p>[어떤 개발자인지 — 예: 사용자가 믿고 쓸 수 있는 서비스를 만드는 백엔드 개발자입니다.]</p>
-          <p>[어떻게 시작했는지 — 개발을 시작하게 된 계기]</p>
-          <p>[무엇을 중요하게 보는지 — 예: 테스트 통과에서 끝내지 않고 실제 환경에서 확인하는 습관]</p>
-          <p>[어떤 자리를 찾는지 — 희망 직무와 팀]</p>
-          <p>[일 밖의 나 — 취미, 요즘 즐기는 것]</p>
-        </div>
-      </div>
-
-      <p class="motto hand">keep learning, be creative, and enjoy every day</p>
-    </section>
-
-    <!-- ===== 3. Experience ===== -->
+    <!-- ===== 4. Experience ===== -->
     <section id="experience" class="section">
       <p class="hand">where i've been</p>
       <h2 class="section-title">Experience</h2>
@@ -270,7 +270,6 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 [이름]</span>
         <a href="#home">맨 위로 ↑</a>
       </div>
     </footer>
@@ -320,8 +319,7 @@
 
     // 스크롤 위치에 맞춰 메뉴 강조
     const links = document.querySelectorAll('.nav-link');
-    // 프로젝트 섹션은 Home 메뉴에 속함
-    const navTarget = { home: 'home', projects: 'home', about: 'about', experience: 'experience' };
+    const navTarget = { home: 'home', about: 'about', projects: 'projects', experience: 'experience' };
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (!entry.isIntersecting) return;
