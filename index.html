@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>포트폴리오</title>
+  <!-- 글꼴: 본문 Pretendard, 손글씨 라벨 Nanum Pen Script (오프라인이면 시스템 글꼴로 대체됨) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== 모바일 상단 바 ===== -->
+  <header class="topbar">
+    <a href="#home" class="brand">[이름]</a>
+    <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="sidebar">☰</button>
+  </header>
+
+  <!-- ===== 왼쪽 고정 사이드바 ===== -->
+  <aside class="sidebar" id="sidebar">
+    <a href="#home" class="brand">[이름]</a>
+
+    <div class="sidebar-intro">
+      <p class="role">Backend <strong>Developer</strong></p>
+      <p class="tagline">끊임없이 배우고, 창의력을 발휘하고, 일상을 즐기는 개발자입니다.</p>
+    </div>
+
+    <ul class="contact">
+      <li><a href="mailto:[이메일]">✉ [이메일]</a></li>
+      <li><a href="[GitHub 주소]" target="_blank" rel="noopener">GitHub ↗</a></li>
+      <li><a href="[블로그 주소]" target="_blank" rel="noopener">Blog ↗</a></li>
+      <li><a href="[이력서 PDF 경로]" target="_blank" rel="noopener">이력서 <span class="muted">PDF</span></a></li>
+    </ul>
+
+    <nav class="nav" aria-label="페이지 메뉴">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+    </nav>
+
+    <button class="theme-toggle" type="button" aria-label="다크 모드로 전환">◐</button>
+  </aside>
+
+  <main class="main">
+
+    <!-- ===== 1. Home: 소개 ===== -->
+    <section id="home" class="section hero">
+      <div class="hero-copy">
+        <p class="hand">hi, nice to meet you</p>
+        <h1 class="hero-title">[이름]</h1>
+        <p class="hero-text">끊임없이 배우고, 창의력을 발휘하고,<br>일상을 즐기는 개발자입니다.</p>
+        <a href="#projects" class="btn btn-primary">프로젝트 보러 가기 ↓</a>
+      </div>
+
+      <!-- 3D 프로젝트 오브젝트 (js/hero3d.js). 불러오기에 실패하면 숨겨진 채로 남음 -->
+      <div class="hero-stage" aria-hidden="true">
+        <canvas class="hero-canvas"></canvas>
+        <div class="hero-label"></div>
+        <p class="hero-hint hand">오브젝트를 눌러 보세요</p>
+      </div>
+    </section>
+
+    <!-- ===== 1-2. Home: 프로젝트 (케이스 스터디 카드) ===== -->
+    <section id="projects" class="section">
+      <p class="hand">selected work</p>
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project-list">
+
+        <!-- 공동 플레이리스트 -->
+        <details class="card project-card" id="proj-playlist">
+          <summary>
+            <div class="project-head">
+              <h3>공동 플레이리스트</h3>
+              <p class="project-role">좋아요 · 랭킹 · 보관함 담당</p>
+              <p class="project-summary">자신의 플레이리스트를 구성 및 공유하며 다수의 인원과 음악을 즐길 수 있는 웹사이트입니다.</p>
+              <ul class="tags">
+                <li>Java</li>
+                <li>MySQL</li>
+              </ul>
+              <p class="badge">동시성 이슈 해결 — 비관적 락</p>
+            </div>
+            <span class="chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <dl class="project-detail">
+            <dt>성과</dt>
+            <dd>동시성 문제를 해결했습니다. Git을 통해 팀 프로젝트의 과정을 몸소 겪어볼 수 있었습니다.</dd>
+            <dt>트러블슈팅</dt>
+            <dd>좋아요를 동시에 누를 시 동시성 문제가 발생했고, 이를 비관적 락을 통해 해결했습니다.</dd>
+            <dt>회고</dt>
+            <dd>테스트가 통과해도 운영 DB에서 문제가 날 수 있습니다. 락처럼 DB 고유 동작에 기대는 부분은 실제 DB(MySQL)에서 직접 확인해야 합니다.</dd>
+          </dl>
+        </details>
+
+        <!-- AI Vocabulary -->
+        <details class="card project-card" id="proj-vocab">
+          <summary>
+            <div class="project-head">
+              <h3>AI Vocabulary</h3>
+              <p class="project-role">기획</p>
+              <p class="project-summary">영단어 학습을 위한 AI 기반 학습 웹입니다. 사용자의 오타를 바로잡고, 카드 형태로 단어를 저장합니다.</p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>Gemini API</li>
+                <li>Render</li>
+              </ul>
+              <p class="badge">API 호출 전 사전 검증으로 토큰 절약</p>
+            </div>
+            <span class="chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <dl class="project-detail">
+            <dt>성과</dt>
+            <dd>토큰을 최소화하기 위한 아키텍처를 고민했습니다. Gemini API를 사용하고 Render를 통해 배포했습니다.</dd>
+            <dt>트러블슈팅</dt>
+            <dd>토큰을 최소화하기 위해 Gemini API에 요청하기 전까지 여러 조건을 걸었습니다. 무료 사전 라이브러리를 가져와 단어의 존재 유무를 먼저 파악했습니다.</dd>
+            <dt>회고</dt>
+            <dd>Gemini API 사용 및 배포 사이트를 찾아보며, 적은 비용으로 할 수 있는 범위가 어디까지인지 고민하게 되었습니다.</dd>
+          </dl>
+        </details>
+
+        <!-- 360 뽀모도로 -->
+        <details class="card project-card" id="proj-pomodoro">
+          <summary>
+            <div class="project-head">
+              <h3>360 뽀모도로</h3>
+              <p class="project-role">기획</p>
+              <p class="project-summary">'시간이 주는 압박에서 벗어나고 싶다면, 시계를 반대로 돌리자'라는 발상에서 나온 three.js 기반 웹사이트입니다.</p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>three.js</li>
+                <li>Render</li>
+              </ul>
+              <p class="badge">PC·모바일별 회전 감도 조절</p>
+            </div>
+            <span class="chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <dl class="project-detail">
+            <dt>설명</dt>
+            <dd>360도 돌아가는 3D 시계에 타이머 기능을 넣어 사이트 중앙에 배치했습니다.</dd>
+            <dt>성과</dt>
+            <dd>three.js, Node.js 등 새로운 기술을 시도했습니다. Render를 통해 배포했습니다.</dd>
+            <dt>트러블슈팅</dt>
+            <dd>PC와 휴대폰 환경에 맞춰 회전 감도를 조절했습니다.</dd>
+            <dt>회고</dt>
+            <dd>사용자 감도에 맞춘 회전력을 고민하게 되었고, 그 감도가 PC와 휴대폰에 따라 달라져야 한다는 것을 알게 되었습니다.</dd>
+          </dl>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- ===== 2. About ===== -->
+    <section id="about" class="section">
+      <p class="hand">about me</p>
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about">
+        <figure class="photo-card">
+          <!-- 사진 파일을 넣으면 아래 div를 <img src="images/profile.jpg" alt="프로필 사진"> 로 교체 -->
+          <div class="photo-placeholder">사진</div>
+        </figure>
+
+        <div class="about-text">
+          <p class="about-lead">반갑습니다, [이름]입니다!</p>
+          <p>[어떤 개발자인지 — 예: 사용자가 믿고 쓸 수 있는 서비스를 만드는 백엔드 개발자입니다.]</p>
+          <p>[어떻게 시작했는지 — 개발을 시작하게 된 계기]</p>
+          <p>[무엇을 중요하게 보는지 — 예: 테스트 통과에서 끝내지 않고 실제 환경에서 확인하는 습관]</p>
+          <p>[어떤 자리를 찾는지 — 희망 직무와 팀]</p>
+          <p>[일 밖의 나 — 취미, 요즘 즐기는 것]</p>
+        </div>
+      </div>
+
+      <p class="motto hand">keep learning, be creative, and enjoy every day</p>
+    </section>
+
+    <!-- ===== 3. Experience ===== -->
+    <section id="experience" class="section">
+      <p class="hand">where i've been</p>
+      <h2 class="section-title">Experience</h2>
+      <a href="[이력서 PDF 경로]" class="btn btn-primary" target="_blank" rel="noopener">이력서 PDF 받기 ↗</a>
+
+      <h3 class="group-title hand">education</h3>
+      <div class="accordion">
+        <details class="card acc-item">
+          <summary>
+            <div>
+              <p class="acc-title">[교육 과정·부트캠프명]</p>
+              <p class="acc-date">[YYYY.MM – YYYY.MM]</p>
+            </div>
+            <span class="chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <ul class="acc-body">
+            <li>[배운 내용 / 주요 활동]</li>
+          </ul>
+        </details>
+        <details class="card acc-item">
+          <summary>
+            <div>
+              <p class="acc-title">[학교명] · [전공]</p>
+              <p class="acc-date">[YYYY.MM – YYYY.MM]</p>
+            </div>
+            <span class="chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <ul class="acc-body">
+            <li>[관련 수업 / 활동]</li>
+          </ul>
+        </details>
+      </div>
+
+      <h3 class="group-title hand">team projects</h3>
+      <div class="accordion">
+        <details class="card acc-item">
+          <summary>
+            <div>
+              <p class="acc-title">공동 플레이리스트 · 백엔드</p>
+              <p class="acc-date">[YYYY.MM – YYYY.MM]</p>
+            </div>
+            <span class="chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <ul class="acc-body">
+            <li>좋아요, 랭킹, 보관함 기능 담당</li>
+            <li>좋아요 동시 요청 시 발생한 동시성 문제를 비관적 락으로 해결</li>
+            <li>Git 브랜치·PR 기반 협업</li>
+          </ul>
+        </details>
+      </div>
+
+      <h3 class="group-title hand">certificates</h3>
+      <div class="accordion">
+        <details class="card acc-item">
+          <summary>
+            <div>
+              <p class="acc-title">[자격증명]</p>
+              <p class="acc-date">[취득일]</p>
+            </div>
+            <span class="chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <ul class="acc-body">
+            <li>[발급 기관]</li>
+          </ul>
+        </details>
+      </div>
+
+      <h3 class="group-title hand">skills</h3>
+      <div class="card skills">
+        <div class="skill-row">
+          <span class="skill-label">Language</span>
+          <ul class="tags"><li>Java</li><li>Python</li><li>JavaScript</li></ul>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">DB</span>
+          <ul class="tags"><li>MySQL</li></ul>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Etc</span>
+          <ul class="tags"><li>three.js</li><li>Node.js</li><li>Git</li><li>Render</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 공통 푸터 카드 ===== -->
+    <footer class="section footer">
+      <div class="card footer-card">
+        <p class="hand">thanks for stopping by!</p>
+        <p class="footer-title">함께 만들어갈<br>기회를 기다립니다.</p>
+        <div class="footer-actions">
+          <button type="button" class="btn btn-primary copy-email" data-email="[이메일]">이메일 복사</button>
+          <a href="[이력서 PDF 경로]" class="btn" target="_blank" rel="noopener">이력서 ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 [이름]</span>
+        <a href="#home">맨 위로 ↑</a>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    // 다크 모드: 선택을 기억하고, 처음엔 시스템 설정을 따름
+    const root = document.documentElement;
+    const themeBtn = document.querySelector('.theme-toggle');
+    const saved = localStorage.getItem('theme');
+    if (saved) root.dataset.theme = saved;
+    else if (matchMedia('(prefers-color-scheme: dark)').matches) root.dataset.theme = 'dark';
+    themeBtn.addEventListener('click', () => {
+      const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      localStorage.setItem('theme', next);
+    });
+
+    // 모바일 메뉴 열기/닫기
+    const menuBtn = document.querySelector('.menu-toggle');
+    const sidebar = document.getElementById('sidebar');
+    menuBtn.addEventListener('click', () => {
+      const open = sidebar.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open);
+    });
+    sidebar.querySelectorAll('a[href^="#"]').forEach(a =>
+      a.addEventListener('click', () => {
+        sidebar.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', false);
+      })
+    );
+
+    // 이메일 복사
+    document.querySelectorAll('.copy-email').forEach(btn =>
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(btn.dataset.email);
+          const label = btn.textContent;
+          btn.textContent = '복사됨 ✓';
+          setTimeout(() => (btn.textContent = label), 1500);
+        } catch {
+          location.href = 'mailto:' + btn.dataset.email;
+        }
+      })
+    );
+
+    // 스크롤 위치에 맞춰 메뉴 강조
+    const links = document.querySelectorAll('.nav-link');
+    // 프로젝트 섹션은 Home 메뉴에 속함
+    const navTarget = { home: 'home', projects: 'home', about: 'about', experience: 'experience' };
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = navTarget[entry.target.id];
+        links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + id));
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    Object.keys(navTarget).forEach(id => observer.observe(document.getElementById(id)));
+  </script>
+
+  <!-- three.js: 프로젝트 안의 vendor 폴더에서 불러옴 (r170) -->
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.js" } }
+  </script>
+  <script type="module" src="js/hero3d.js"></script>
+</body>
+</html>
